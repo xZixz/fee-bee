@@ -14,6 +14,7 @@ import org.jetbrains.kotlin.gradle.dsl.KotlinJvmProjectExtension
 fun Project.configureKotlinAndroid(commonExtension: CommonExtension) {
     commonExtension.apply {
         compileSdk = 37
+        compileSdkMinor = 2
 
         defaultConfig.apply {
             minSdk = 24
