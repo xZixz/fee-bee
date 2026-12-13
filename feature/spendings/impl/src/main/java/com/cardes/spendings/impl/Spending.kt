@@ -3,12 +3,9 @@ package com.cardes.spendings.impl
 import android.content.res.Configuration
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -17,7 +14,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.cardes.data.fake.Fake
-import com.cardes.designsystem.component.CategoryChip
 import com.cardes.designsystem.theme.FeeBeeTheme
 import com.cardes.designsystem.theme.Spacing
 import com.cardes.domain.entity.Spending
@@ -61,21 +57,6 @@ private fun Cost(
         style = MaterialTheme.typography.bodyLarge,
         text = "$amount $currency",
     )
-}
-
-@Composable
-fun CategoryChipsRow(
-    spending: Spending,
-    modifier: Modifier = Modifier,
-) {
-    LazyRow(
-        modifier = modifier,
-        horizontalArrangement = Arrangement.spacedBy(Spacing.xs),
-    ) {
-        items(spending.categories) { category ->
-            CategoryChip(text = category.name)
-        }
-    }
 }
 
 @Preview(

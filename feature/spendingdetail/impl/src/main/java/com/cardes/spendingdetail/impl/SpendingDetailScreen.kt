@@ -85,7 +85,7 @@ fun SpendingDetail(
         Spacer(modifier = Modifier.height(10.dp))
         FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             spendingUiState.categories.forEach { category ->
-                CategoryChip(text = category.name)
+                CategoryChip(text = category.name, emoji = category.emoji)
             }
         }
         Spacer(modifier = Modifier.weight(1.0f))
